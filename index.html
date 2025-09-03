@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rutvi's Car Showroom</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #c62828;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #b71c1c;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #c62828;
+    }
+
+    .brands, .car-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .brand, .car {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .brand h3, .car h3 {
+      margin-top: 0;
+      color: #c62828;
+    }
+
+    .car ul, #student-scheme ul {
+      padding-left: 20px;
+    }
+
+    #certificate, #location, #student-scheme {
+      background-color: #fff;
+      margin: 20px auto;
+      border-top: 1px solid #eee;
+    }
+
+    #location iframe {
+      margin-top: 10px;
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 8px;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    a {
+      color: #c62828;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rutvi's Car Showroom</h1>
+    <p>Authorized Dealer for Toyota, Eicher, Tata Motors, Hyundai, and Mahindra</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#brands">Brands</a>
+    <a href="#cars">Cars</a>
+    <a href="#certificate">Certificate</a>
+    <a href="#location">Location</a>
+    <a href="#student-scheme">Student Offers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to Rutvi's Showroom</h2>
+    <p>Your trusted destination for brand new cars from top automobile manufacturers. Explore our collection, get expert advice, and drive home your dream car today!</p>
+  </section>
+
+  <section id="brands">
+    <h2>Our Brands</h2>
+    <div class="brands">
+      <div class="brand"><h3>Toyota</h3></div>
+      <div class="brand"><h3>Eicher</h3></div>
+      <div class="brand"><h3>Tata Motors</h3></div>
+      <div class="brand"><h3>Hyundai</h3></div>
+      <div class="brand"><h3>Mahindra</h3></div>
+    </div>
+  </section>
+
+  <section id="cars">
+    <h2>Available Cars</h2>
+    <div class="car-list">
+      <div class="car">
+        <h3>Toyota Fortuner</h3>
+        <ul>
+          <li>Engine: 2.8L Diesel</li>
+          <li>Fuel: Diesel</li>
+          <li>Seating Capacity: 7</li>
+          <li>Price: ₹32,00,000+</li>
+        </ul>
+      </div>
+      <div class="car">
+        <h3>Tata Nexon</h3>
+        <ul>
+          <li>Engine: 1.2L Turbo</li>
+          <li>Fuel: Petrol</li>
+          <li>Seating Capacity: 5</li>
+          <li>Price: ₹8,00,000+</li>
+        </ul>
+      </div>
+      <div class="car">
+        <h3>Hyundai Creta</h3>
+        <ul>
+          <li>Engine: 1.5L Petrol</li>
+          <li>Fuel: Petrol</li>
+          <li>Seating Capacity: 5</li>
+          <li>Price: ₹11,00,000+</li>
+        </ul>
+      </div>
+      <div class="car">
+        <h3>Mahindra XUV700</h3>
+        <ul>
+          <li>Engine: 2.2L Diesel</li>
+          <li>Fuel: Diesel</li>
+          <li>Seating Capacity: 7</li>
+          <li>Price: ₹14,00,000+</li>
+        </ul>
+      </div>
+      <div class="car">
+        <h3>Eicher Pro 2049</h3>
+        <ul>
+          <li>Engine: 2.0L Diesel</li>
+          <li>Fuel: Diesel</li>
+          <li>Seating Capacity: 2 (Truck)</li>
+          <li>Price: ₹10,50,000+</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificate">
+    <h2>Authorized Dealership</h2>
+    <p>Rutvi's Car Showroom is a certified and authorized dealer for top automobile brands including Toyota, Eicher, Tata Motors, Hyundai, and Mahindra.</p>
+    <p>Dealership Certificate No: <strong>DL/IND/2023/ACR-77890</strong></p>
+    <p>Issued by: <strong>Auto Dealers Regulatory Board of India</strong></p>
+    <p>Valid Till: <strong>31st December 2026</strong></p>
+  </section>
+
+  <section id="location">
+    <h2>Showroom Location</h2>
+    <p>Visit us at our showroom located at:</p>
+    <p><strong>Rutvi's Car Showroom,</strong><br>
+      SG Highway, Opp. XYZ Mall,<br>
+      Ahmedabad, Gujarat – 380015</p>
+    <p>View on Map:</p>
+    <iframe src="https://www.google.com/maps?q=Ahmedabad,+Gujarat,+India&output=embed"></iframe>
+  </section>
+
+  <section id="student-scheme">
+    <h2>Student Discount Schemes</h2>
+    <p>We offer special pricing and flexible finance plans for students and recent graduates.</p>
+    <ul>
+      <li>🎓 Up to ₹25,000 discount on select models</li>
+      <li>📄 Easy documentation with student ID</li>
+      <li>💳 Low down payment & 0% EMI for the first 3 months</li>
+      <li>🚗 Priority delivery for college campuses</li>
+    </ul>
+    <p>To apply, visit the showroom with your college ID or <a href="#contact">contact us</a>.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Working Hours:</strong> Monday to Saturday, 9:00 AM – 8:00 PM</p>
+    <p><strong>Sunday:</strong> Closed</p>
+    <p>Email: <a href="mailto:info@rutvicarshowroom.com">info@rutvicarshowroom.com</a></p>
+    <p>Phone: <a href="tel:+911234567890">+91 12345 67890</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Rutvi's Car Showroom. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
